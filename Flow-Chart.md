@@ -1,0 +1,2 @@
+## Flow Chart
+![flowchart](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fdbdfe270-937c-4347-9968-8234a9ac33c1%2Fdataflow.png?table=block&id=df8a5b18-49a5-44b2-9c6c-e5ae009e17c8&spaceId=82d63a72-8254-4cde-bf1e-b2597b7c099c&width=1630&userId=c7f8e7ac-3154-4818-9c8b-33b3b2606730&cache=v2)
