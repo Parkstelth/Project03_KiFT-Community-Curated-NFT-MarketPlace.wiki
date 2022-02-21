@@ -1,5 +1,5 @@
 ## Logo
-![LOGO](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/f8d283a8-9024-46c1-b8b9-d02add9a5152/Screen_Shot_2022-01-28_at_11.25.47_AM.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220220%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220220T022706Z&X-Amz-Expires=86400&X-Amz-Signature=8304621b036f0def36d276309b606c02255ffac3544741f83d225ebfe880f04d&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Screen%2520Shot%25202022-01-28%2520at%252011.25.47%2520AM.png%22&x-id=GetObject)
+![LOGO](https://codestates.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Ff8d283a8-9024-46c1-b8b9-d02add9a5152%2FScreen_Shot_2022-01-28_at_11.25.47_AM.png?table=block&id=3ec8f64a-c04e-4785-808b-a9ab087f6561&spaceId=82d63a72-8254-4cde-bf1e-b2597b7c099c&width=2000&userId=&cache=v2)
 
 ## Dev history
 4차 산업시대에 접어들면서 NFT 관련 시장에 대한 관심은 지속적으로 상승하는 추세입니다. 그러나 NFT를 구매하거나 판매할 수 있는 장소, 소위 NFT 마켓플레이스들은, 사용자와 예술가들 사이에 구매/판매 관계만 형성이 될 뿐, 커뮤니티 기반의 소통 플랫폼이 전혀 마련되지 않고 있습니다. KiFT는 단순히 NFT를 사고파는 플랫폼을 넘어서, 사용자들이 적극적으로 특정 예술가들을 지목하고 홍보할 수 있는 투표 기반 커뮤니티를 마련하고 싶었습니다. 사용자들의 활동은 KFT라는 인센티브 기반 토큰으로 보상을 받고, 해당 토큰으로 어느 예술가를 쇼케이스 할 지에 대한 투표권을 행사합니다. 또한, NFT를 직접 만들어서 배포해보고 싶은 사용자들을 위해 편리한 NFT 생성 툴을 만들었습니다.
